@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated outputs (results, figures, model weights)
+output/
+outputs/
+results/
+*.pth
+*.pt
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local environment variables
+.env
+
+# stores prev lecture notes/labs for personal reference
+/ref
+# datasets are not redistributed (see README): Spot-the-Diff images are downloaded by hand,
+# Oxford images by main.ipynb on first run. Only our own handheld photos are tracked.
+data/*
+!data/handheld/

@@ -1,0 +1,15 @@
+# CSCI 3240U Course Project: are two images of the same scene, and what changed?
+# Install with:  pip install -r requirements.txt
+
+# Image I/O, SIFT keypoints, matching, RANSAC homography / fundamental matrix,
+# warping, filtering, Otsu, contours and IntelligentScissorsMB. SIFT is in the
+# main module from 4.4 onward, so opencv-contrib-python is not needed.
+opencv-python>=4.8
+numpy>=1.24
+
+# Plotting images, difference maps and result figures.
+matplotlib>=3.7
+
+# Running main.ipynb.
+notebook>=7.0
+ipykernel>=6.25
